@@ -1,7 +1,7 @@
 # Docker-compose override: serve game files from a named volume
 services:
   cod2_sync:
-    image: alpine:3.24
+    image: alpine:3.25
     volumes:
       - ./cod2server/main:/source:ro
       - cod2_main:/dest
